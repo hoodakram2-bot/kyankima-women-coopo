@@ -1,0 +1,97 @@
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            color: #333; 
+            line-height: 1.6; 
+            scroll-behavior: smooth;
+        }
+
+        /* Header*/
+        header { 
+            background: #16781b;
+            color: white; 
+            padding: 40px 20px; 
+            text-align: center; 
+        }
+
+        /*Navigation Bar */
+        nav {
+            background:#044908;
+            display: flex; 
+            justify-content: center; 
+            flex-wrap: wrap; 
+            padding: 10px; 
+            z-index: 1000;
+            position: -webkit-sticky; 
+            position: sticky; 
+            top: 0; 
+        }
+        nav a { 
+            color: rgb(206, 16, 121); 
+            text-decoration: none; 
+            padding: 10px 15px; 
+            font-size: 14px; 
+            font-weight: bold;
+        }
+
+           /* SECTION PART */
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: #989595;
+            border-radius: 8px;
+            margin-top: 20px;
+            max-width: 1000px;
+        }
+        h2 { border-bottom: 2px solid #2E7D32; padding-bottom: 10px; color: #2E7D32; }
+
+        /* Product Grid */
+        .product-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); 
+            gap: 15px; 
+            margin-top: 20px;
+        }
+        .product-card { 
+            border: 1px solid #ddd; 
+            padding: 10px; 
+            text-align: center; 
+            border-radius: 8px;
+            background: #fff;
+        }
+        .product-card img { width: 100%; border-radius: 5px; height: 100px; object-fit: cover; }
+        .price { color: #d32f2f; font-weight: bold; display: block; margin-top: 5px; }
+
+        /* Health section*/
+        .health-box { 
+            background: #e8f5e9; 
+            padding: 15px; 
+            border-radius: 8px; 
+            margin-bottom: 15px;
+            border-left: 5px solid #2E7D32;
+        }
+
+        /* FAQ Section */
+        .faq-item { margin-bottom: 15px; }
+        .faq-item b { color: #333; }
+
+        /* Footer */
+        footer { 
+            background: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+            margin-top: 40px; 
+        }
+
+        /* Call Button */
+        .call-btn {
+            display: inline-block;
+            background: #d32f2f;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
